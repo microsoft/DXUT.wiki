@@ -1,4 +1,4 @@
-![DirectX Logo](https://github.com/Microsoft/DXUT/wiki/Dx_logo.GIF) **DXUT for Direct3D 11** is a "GLUT"-like framework for Direct3D 11.x Win32 desktop applications; primarily samples, demos, and prototypes.
+![DirectX Logo](https://github.com/Microsoft/DXUT/wiki/Dx_logo.GIF) **DXUT for Direct3D 11** is a "GLUT"-like framework for Direct3D 11.x Windows desktop applications; primarily samples, demos, and prototypes.
 
 See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-win32-desktop-update.aspx) for an overview
 
