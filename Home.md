@@ -2,6 +2,8 @@ DXUT is a "GLUT"-like framework for Direct3D 11.x Win32 desktop applications; pr
 
 See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-win32-desktop-update.aspx) for an overview
 
+[[DXUT]] framework
+
 # Disclaimer
 
 DXUT is being provided as a porting aid for older code that makes use of the legacy DirectX SDK, the deprecated D3DX9/D3DX11 library, and the DXUT11 framework. It is a cleaned up version of the original DXUT11 that will build with the Windows 8.x SDK and does not make use of any legacy DirectX SDK or DirectSetup deployed components.
@@ -11,3 +13,6 @@ DXUT is being provided as a porting aid for older code that makes use of the leg
 
 # CodePlex
 DXUT is hosted on [CodePlex](http://go.microsoft.com/fwlink/?LinkId=320437). See that website for documentation, issues tracking, and discussions.
+
+# Porting from D3DX
+See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
