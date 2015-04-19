@@ -28,4 +28,41 @@ This code is designed to build with Visual Studio 2010 or later. It requires Dir
 
 This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx ) and [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx).
 
+# Adding to a VS solution
+You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx) to reference the DXUT vcxproj files in your solution, or more commonly you just add the various DXUT files directly to your project. By convention, they are put into a "DXUT" filter and this includes both Core and Optional content--only Core is 'required'.
+
+* _DXUT_2015_ is for Windows desktop applications building with VS 2015. 
+* _DXUT_2013_ is for Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher. 
+* _DXUT_2012_ is for Windows desktop applications building with VS 2012 Express for Desktop, VS 2012 Professional or higher 
+* _DXUT_2010_ is for Windows desktop applications building with VS 2010 using the Windows 8.1 SDK
+
+In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the Additional Include Directories properties. Click Apply.
+
+When using VS 2010 with the Windows 8.1 SDK, you'll need to apply the [correct .props files](http://blogs.msdn.com/b/vcblog/archive/2012/11/23/using-the-windows-8-sdk-with-visual-studio-2010-configuring-multiple-projects.aspx) to your projects as well as use the correct DXUT project.  
+
+# Using in combination with DirectXTK
+This updated version of DXUT11 includes copies of the standalone modules DDSTextureLoader, WICTextureLoader, and ScreenGrab to provide support previously provided by the deprecated D3DX11 library. These modules are also present in the [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929) library. If you are using both DXUT and DirectXTK in the same project, you need to remove these three modules (`DDSTextureLoader.h`, `DDSTextureLoader.cpp`, `ScreenGrab.h`, `ScreenGrab.cpp`, `WICTextureLoader.h`, and `WICTextureLoader.cpp`) from `DXUT\Core` to avoid link errors or header-mismatch.
+
+Removing the `DXUT\Optional\SDKmesh.*` files is also recommended. Use the DirectXTK Model class instead.
+
+You need to add the `DirectXTK\Inc` folder to the Additional Includes search path for DXUT.
+
+See [this sample](http://code.msdn.microsoft.com/DXUTDirectXTK-Simple-Win32-9cf797e9).
+
+Note that DXUT uses left-handed view coordinates. Many aspects of DirectXTK default to right-handed view coordinates, but can be made to work with left-handed as well.
+
+# Dependencies 
+The DXUT library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/archive/2012/05/07/hlsl-fxc-and-d3dcompile.aspx) to be present at runtime.
+
+* When using the Windows 8.1 SDK and targeting only Windows 8.1, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image.
+
+* When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46.DLL` or `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder.
+
+    %ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64
+    
+    %ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64
+
+DXUT makes use of `LOAD_LIBRARY_SEARCH_SYSTEM32` which requires [KB 2533623](http://support.microsoft.com/kb/2533623) to be installed (already included with Windows Vista Service Pack 2 and Windows 7 Service Pack 1).
+ 
+When creating a device with the `D3D11_CREATE_DEVICE_DEBUG` flag, you must have the [correct version](http://blogs.msdn.com/b/chuckw/archive/2012/11/30/direct3d-sdk-debug-layer-tricks.aspx) of the SDKDebugLayer installed on your system for your OS.
 
