@@ -18,3 +18,5 @@
 [DirectXTex](https://github.com/Microsoft/DirectXTex)
 
 [Effects 11](https://github.com/Microsoft/FX11)
+
+[DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
