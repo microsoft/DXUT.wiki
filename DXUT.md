@@ -40,6 +40,37 @@ In your application's project settings, on the "C++ / General" page set Configur
 
 When using VS 2010 with the Windows 8.1 SDK, you'll need to apply the [correct .props files](http://blogs.msdn.com/b/vcblog/archive/2012/11/23/using-the-windows-8-sdk-with-visual-studio-2010-configuring-multiple-projects.aspx) to your projects as well as use the correct DXUT project.  
 
+# Direct3D 11.1
+If Direct3D 11.1 is supported on the platform at runtime, DXUT will have a Direct3D 11.1 device and immediate device context available for use. If the system only supports DirectX 11.0, these two interface pointers will be null.
+
+    auto dev1 = DXUTGetD3D11Device1();
+    auto context1 = DXUTGetD3D11DeviceContext1();
+    
+    if ( dev1 )
+        // platform supports DirectX 11.1 or later
+
+DirectX 11.1 is supported on Windows 8.0 or later, and Windows 7 Service Pack 1 with [KB2670838](http://support.microsoft.com/kb/2670838) installed. Note that DirectX 11.1 specific hardware features including Feature Level 11.1 are only available on Windows 8.x.
+
+* [Direct3D 11.1 Features](http://msdn.microsoft.com/en-us/library/hh404562.aspx)
+* [Platform Update for Windows 7](http://msdn.microsoft.com/en-us/library/jj863687.aspx)
+* [DirectX 11.1 and Windows 7 Update](http://blogs.msdn.com/b/chuckw/archive/2013/02/26/directx-11-1-and-windows-7-update.aspx)
+* [DirectX 11.1 and Windows 7](http://blogs.msdn.com/b/chuckw/archive/2012/11/14/directx-11-1-and-windows-7.aspx)
+
+# Direct3D 11.2
+DXUT support for Direct3D 11.2 is optional since it requires the Windows 8.1 SDK. To enable this support, add a _PreprocessorDefine_ to your VS 2013 project ``USE_DIRECT3D11_2``.
+
+If Direct3D 11.2 is supported on the platform at runtime, DXUT will have a Direct3D 11.2 device and immediate device context available for use. If the system only supports DirectX 11.0 or 11.1, these two interface pointers will be null.
+
+    auto dev2 = DXUTGetD3D11Device2();
+    auto context2 = DXUTGetD3D11DeviceContext2();
+
+    if ( dev2 )
+        // platform supports DirectX 11.2 or later
+
+DirectX 11.2 is supported on Windows 8.1 or later. The primary feature it provides is Tiled Resources.
+
+* [Direct3D 11.2 Features](http://msdn.microsoft.com/en-us/library/windows/desktop/dn312084.aspx)
+
 # Using in combination with DirectXTK
 This updated version of DXUT11 includes copies of the standalone modules DDSTextureLoader, WICTextureLoader, and ScreenGrab to provide support previously provided by the deprecated D3DX11 library. These modules are also present in the [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929) library. If you are using both DXUT and DirectXTK in the same project, you need to remove these three modules (`DDSTextureLoader.h`, `DDSTextureLoader.cpp`, `ScreenGrab.h`, `ScreenGrab.cpp`, `WICTextureLoader.h`, and `WICTextureLoader.cpp`) from `DXUT\Core` to avoid link errors or header-mismatch.
 
@@ -58,9 +89,9 @@ The DXUT library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/ar
 
 * When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46.DLL` or `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder.
 
-    %ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64
+    ``%ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64``
     
-    %ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64
+    ``%ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64``
 
 DXUT makes use of `LOAD_LIBRARY_SEARCH_SYSTEM32` which requires [KB 2533623](http://support.microsoft.com/kb/2533623) to be installed (already included with Windows Vista Service Pack 2 and Windows 7 Service Pack 1).
  
