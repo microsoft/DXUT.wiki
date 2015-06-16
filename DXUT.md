@@ -57,7 +57,7 @@ DirectX 11.1 is supported on Windows 8.0 or later, and Windows 7 Service Pack 1 
 * [DirectX 11.1 and Windows 7](http://blogs.msdn.com/b/chuckw/archive/2012/11/14/directx-11-1-and-windows-7.aspx)
 
 # Direct3D 11.2
-DXUT support for Direct3D 11.2 is optional since it requires the Windows 8.1 SDK. To enable this support, add a _PreprocessorDefine_ to your VS 2013 project ``USE_DIRECT3D11_2``.
+_DXUT support for Direct3D 11.2 is optional since it requires the Windows 8.1 SDK. To enable this support, add a PreprocessorDefine to your VS 2013 project ``USE_DIRECT3D11_2``._
 
 If Direct3D 11.2 is supported on the platform at runtime, DXUT will have a Direct3D 11.2 device and immediate device context available for use. If the system only supports DirectX 11.0 or 11.1, these two interface pointers will be null.
 
@@ -72,7 +72,7 @@ DirectX 11.2 is supported on Windows 8.1 or later. The primary feature it provid
 * [Direct3D 11.2 Features](http://msdn.microsoft.com/en-us/library/windows/desktop/dn312084.aspx)
 
 # Direct3D 11.3
-DXUT support for Direct3D 11.3 is optional since it requires the Windows 10 SDK. To enable this support, add a _PreprocessorDefine_ to your VS 2015 project ``USE_DIRECT3D11_3``.
+_DXUT support for Direct3D 11.3 is optional since it requires the Windows 10 SDK. To enable this support, add a PreprocessorDefine to your VS 2015 project ``USE_DIRECT3D11_3``._
 
 If Direct3D 11.3 is supported on the platform at runtime, DXUT will have a Direct3D 11.3 device and immediate device context available for use. If the system only supports DirectX 11.0, 11.1 or 11.2, these two interface pointers will be null.
 
