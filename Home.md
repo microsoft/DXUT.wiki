@@ -6,6 +6,8 @@ See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-
 
 [[DXUT]] framework
 
+[[Samples]]
+
 [[Resources]]
 
 # Disclaimer
