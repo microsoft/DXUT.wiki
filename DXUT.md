@@ -71,6 +71,21 @@ DirectX 11.2 is supported on Windows 8.1 or later. The primary feature it provid
 
 * [Direct3D 11.2 Features](http://msdn.microsoft.com/en-us/library/windows/desktop/dn312084.aspx)
 
+# Direct3D 11.3
+DXUT support for Direct3D 11.3 is optional since it requires the Windows 10 SDK. To enable this support, add a _PreprocessorDefine_ to your VS 2015 project ``USE_DIRECT3D11_3``.
+
+If Direct3D 11.3 is supported on the platform at runtime, DXUT will have a Direct3D 11.3 device and immediate device context available for use. If the system only supports DirectX 11.0, 11.1 or 11.2, these two interface pointers will be null.
+
+    auto dev3 = DXUTGetD3D11Device3();
+    auto context3 = DXUTGetD3D11DeviceContext3();
+
+    if ( dev3 )
+        // platform supports DirectX 11.3 or later
+
+DirectX 11.3 is supported on Windows 10.
+
+* [Direct3D 11.3 Features](https://msdn.microsoft.com/en-us/library/windows/desktop/dn914596.aspx)
+
 # Using in combination with DirectXTK
 This updated version of DXUT11 includes copies of the standalone modules DDSTextureLoader, WICTextureLoader, and ScreenGrab to provide support previously provided by the deprecated D3DX11 library. These modules are also present in the [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929) library. If you are using both DXUT and DirectXTK in the same project, you need to remove these three modules (`DDSTextureLoader.h`, `DDSTextureLoader.cpp`, `ScreenGrab.h`, `ScreenGrab.cpp`, `WICTextureLoader.h`, and `WICTextureLoader.cpp`) from `DXUT\Core` to avoid link errors or header-mismatch.
 
