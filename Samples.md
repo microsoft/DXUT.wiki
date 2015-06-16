@@ -1,0 +1,1 @@
+_These samples are available on [GitHub](https://github.com/walbourn/directx-sdk-samples)_
