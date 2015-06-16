@@ -97,3 +97,6 @@ DXUT makes use of `LOAD_LIBRARY_SEARCH_SYSTEM32` which requires [KB 2533623](htt
  
 When creating a device with the `D3D11_CREATE_DEVICE_DEBUG` flag, you must have the [correct version](http://blogs.msdn.com/b/chuckw/archive/2012/11/30/direct3d-sdk-debug-layer-tricks.aspx) of the SDKDebugLayer installed on your system for your OS.
 
+# Release Notes
+DXUT currently requires that ``Font.DDS`` be available in the ``Media\UI`` folder. ``DXUTControls.DDS`` is not actually read at runtime, but is included for completeness.
+
