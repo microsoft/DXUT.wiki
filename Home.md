@@ -18,7 +18,7 @@ DXUT is being provided as a porting aid for older code that makes use of the leg
 * This version of DXUT only supports *Direct3D 11*, and therefore is not compatible with Windows XP or early versions of Windows Vista.
 
 # CodePlex
-DXUT was formerly hosted on [CodePlex](https://dxut.codeplex.com/). See that website for issues tracking, and discussions.
+DXUT was formerly hosted on [CodePlex](https://dxut.codeplex.com/).
 
 # Porting from D3DX
 See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
