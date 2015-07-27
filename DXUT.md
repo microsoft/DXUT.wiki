@@ -24,22 +24,19 @@ DXUTIsD3D11Available, DXUTDoesAppSupportD3D11, DXUTIsAppRenderingWithD3D11
 * The `#define DXUT_VERSION` indicates the release version as a decimal number.
 
 # Building
-This code is designed to build with Visual Studio 2010 or later. It requires Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2012 or later includes the Windows 8.x SDK. Visual Studio 2010 users must install the [standalone Windows 8.1 SDK](http://go.microsoft.com/fwlink/?LinkID=323507). Details on using the Windows 8.x SDK with VS 2010 are described on the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2012/11/23/using-the-windows-8-sdk-with-visual-studio-2010-configuring-multiple-projects.aspx).
+This code is designed to build with Visual Studio 2012 or later. It requires Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2012 or later includes the Windows 8.x SDK.
 
 This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx ) and [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx).
 
 # Adding to a VS solution
-You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx) to reference the DXUT vcxproj files in your solution, or more commonly you just add the various DXUT files directly to your project. By convention, they are put into a "DXUT" filter and this includes both Core and Optional content--only Core is 'required'.
+You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx) to reference the DXUT ``vcxproj`` files in your solution, or more commonly you just add the various DXUT files directly to your project. By convention, they are put into a "DXUT" filter and this includes both Core and Optional content--only Core is 'required'.
 
 * _DXUT_2015_Win10_ is for Windows desktop applications building with VS 2015 and the Windows 10 SDK. 
 * _DXUT_2015_ is for Windows desktop applications building with VS 2015. 
 * _DXUT_2013_ is for Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher. 
 * _DXUT_2012_ is for Windows desktop applications building with VS 2012 Express for Desktop, VS 2012 Professional or higher 
-* _DXUT_2010_ is for Windows desktop applications building with VS 2010 using the Windows 8.1 SDK
 
-In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the Additional Include Directories properties. Click Apply.
-
-When using VS 2010 with the Windows 8.1 SDK, you'll need to apply the [correct .props files](http://blogs.msdn.com/b/vcblog/archive/2012/11/23/using-the-windows-8-sdk-with-visual-studio-2010-configuring-multiple-projects.aspx) to your projects as well as use the correct DXUT project.  
+In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
 
 # Direct3D 11.1
 If Direct3D 11.1 is supported on the platform at runtime, DXUT will have a Direct3D 11.1 device and immediate device context available for use. If the system only supports DirectX 11.0, these two interface pointers will be null.
