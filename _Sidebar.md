@@ -7,7 +7,6 @@
 * Visual Studio 2015
 * Visual Studio 2013
 * Visual Studio 2012
-* VS 2010 SP 1 with the Windows 8.1 SDK
 
 # Related Projects
 
