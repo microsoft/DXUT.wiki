@@ -1,3 +1,5 @@
+See [DXUT for Win32 Desktop Update](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-win32-desktop-update.aspx)
+
 # Differences from the original DXUT11
 * DXUT11 now makes use of the Standard C++ Library; no longer includes CGrowableArray or CDXUTStack
 
