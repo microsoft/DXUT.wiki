@@ -33,10 +33,10 @@ This library has been updated to work without requiring any content from the Dir
 # Adding to a VS solution
 You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx) to reference the DXUT ``vcxproj`` files in your solution, or more commonly you just add the various DXUT files directly to your project. By convention, they are put into a "DXUT" filter and this includes both Core and Optional content--only Core is 'required'.
 
-* _DXUT_2015_Win10_ is for Windows desktop applications building with VS 2015 and the Windows 10 SDK. 
-* _DXUT_2015_ is for Windows desktop applications building with VS 2015. 
-* _DXUT_2013_ is for Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher. 
-* _DXUT_2012_ is for Windows desktop applications building with VS 2012 Express for Desktop, VS 2012 Professional or higher 
+* _DXUT_2015_Win10_ is for Windows desktop applications for Windows 10 building with VS 2015 and the Windows 10 Tools. 
+* _DXUT_2015_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2015. 
+* _DXUT_2013_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher. 
+* _DXUT_2012_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2012 Express for Desktop, VS 2012 Professional or higher 
 
 In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
 
