@@ -22,3 +22,7 @@ DXUT was formerly hosted on [CodePlex](https://dxut.codeplex.com/).
 
 # Porting from D3DX
 See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
+
+# Credits
+
+The DXUT library is the work of Shanon Drone, Jason Sandlin, and David Tuft with contributions from David Cook, Kev Gee, Matt Lee, and Chuck Walbourn.
