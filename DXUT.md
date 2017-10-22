@@ -33,9 +33,44 @@ This library has been updated to work without requiring any content from the Dir
 # Adding to a VS solution
 You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx) to reference the DXUT ``vcxproj`` files in your solution, or more commonly you just add the various DXUT files directly to your project. By convention, they are put into a "DXUT" filter and this includes both Core and Optional content--only Core is 'required'.
 
-* _DXUT_2015_Win10_ is for Windows desktop applications for Windows 10 building with VS 2015 and the Windows 10 Tools
-* _DXUT_2015_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher
-* _DXUT_2013_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher
+<table>
+ <tr>
+  <td>DXUT_2017_Win10</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (15063).</td>
+ </tr>
+ <tr>
+  <td>DXUT_DirectXTK_2017</td>
+  <td>Same as above but without the DDSTextureLoader, ScreenGrab or WICTextureLoader modules as it's assumed you'll be linking with <a href="https://github.com/Microsoft/DirectXTK">DirectXTK</a> which already has them.</td>
+ </tr>
+</table>
+
+> For VS 2017, use of the [15.3 update](https://blogs.msdn.microsoft.com/chuckw/2017/08/14/visual-studio-2017-15-3-update/) or later is recommended.
+
+<table>
+ <tr>
+  <td>DXUT_2015<br />DXUT_DirectXTK_2015</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
+ </tr>
+ <tr>
+  <td>DXUT_2015_Win10<br />DXUT_DirectXTK_2015_Win10</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with the Windows 10 SDK (14393).</td>
+ </tr>
+</table>
+
+> For VS 2015, use of the [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) is recommended.
+
+<table>
+ <tr>
+  <td>DXUT_2013<br />DXUT_DirectXTK_2013</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher.</td>
+ </tr>
+ <tr>
+  <td>DXUT_2013_Win10</td>
+  <td>Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher with the Windows 10 SDK (14393).</td>
+ </tr>
+</table>
+
+> For VS 2013, use of the [Update 5](https://blogs.msdn.microsoft.com/chuckw/2015/07/20/visual-studio-2013-update-5/) is recommended.
 
 In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
 
