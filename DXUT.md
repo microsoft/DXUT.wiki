@@ -159,6 +159,8 @@ The DXUT library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/ar
     
     ``%ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64``
 
+    ``%ProgramFiles(x86)%\Windows kits\10\Redist\D3D\arm, x86 or x64``
+
 DXUT makes use of `LOAD_LIBRARY_SEARCH_SYSTEM32` which requires [KB 2533623](http://support.microsoft.com/kb/2533623) to be installed (already included with Windows Vista Service Pack 2 and Windows 7 Service Pack 1).
  
 When creating a device with the `D3D11_CREATE_DEVICE_DEBUG` flag, you must have the [correct version](http://blogs.msdn.com/b/chuckw/archive/2012/11/30/direct3d-sdk-debug-layer-tricks.aspx) of the SDKDebugLayer installed on your system for your OS.
