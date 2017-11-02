@@ -151,9 +151,9 @@ Note that DXUT uses left-handed view coordinates. Many aspects of DirectXTK defa
 # Dependencies 
 The DXUT library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/archive/2012/05/07/hlsl-fxc-and-d3dcompile.aspx) to be present at runtime.
 
-* When using the Windows 8.1 SDK and targeting only Windows 8.1, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image.
+* When using the Windows 8.1 SDK . Windows 10 SDK and targeting only Windows 8.1 or Windows 10, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image.
 
-* When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46.DLL` or `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder.
+* When using the Windows 8.x SDK or Windows 10 SDK and targeting Windows Vista or later, you can include the `D3DCompile_46.DLL` or `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder.
 
     ``%ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64``
     
