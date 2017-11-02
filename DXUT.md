@@ -36,10 +36,10 @@ You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/a
 <table>
  <tr>
   <td>DXUT_2017_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (15063).</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (16299).</td>
  </tr>
  <tr>
-  <td>DXUT_DirectXTK_2017</td>
+  <td>DXUT_DirectXTK_2017_Win10</td>
   <td>Same as above but without the DDSTextureLoader, ScreenGrab or WICTextureLoader modules as it's assumed you'll be linking with <a href="https://github.com/Microsoft/DirectXTK">DirectXTK</a> which already has them.</td>
  </tr>
 </table>
