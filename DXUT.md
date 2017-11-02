@@ -120,6 +120,23 @@ DirectX 11.3 is supported on Windows 10.
 
 * [Direct3D 11.3 Features](https://msdn.microsoft.com/en-us/library/windows/desktop/dn914596.aspx)
 
+# Direct3D 11.4
+_DXUT support for Direct3D 11.4 is optional since it requires the Windows 10 SDK (14393 or later). To enable this support, add a PreprocessorDefine to your VS 2015/VS 2017 project ``USE_DIRECT3D11_4``._
+
+If Direct3D 11.4 is supported on the platform at runtime, DXUT will have a Direct3D 11.4 device and immediate device context available for use. If the system only supports DirectX 11.0, 11.1 11.2, or 11.3, these two interface pointers will be null.
+
+    auto dev4 = DXUTGetD3D11Device4();
+    auto context4 = DXUTGetD3D11DeviceContext4();
+
+    if ( dev4 )
+        // platform supports DirectX 11.4 or later
+
+DirectX 11.4 is supported on Windows 10 (15086) or later.
+
+> ``D3D11_FEATURE_D311_OPTIONS4`` was added to Windows 10 (14393)
+
+* [Direct3D 11.3 Features](https://msdn.microsoft.com/en-us/library/windows/desktop/dn914596.aspx)
+
 # Using in combination with DirectXTK
 This updated version of DXUT11 includes copies of the standalone modules DDSTextureLoader, WICTextureLoader, and ScreenGrab to provide support previously provided by the deprecated D3DX11 library. These modules are also present in the [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929) library. If you are using both DXUT and DirectXTK in the same project, you need to remove these three modules (`DDSTextureLoader.h`, `DDSTextureLoader.cpp`, `ScreenGrab.h`, `ScreenGrab.cpp`, `WICTextureLoader.h`, and `WICTextureLoader.cpp`) from `DXUT\Core` to avoid link errors or header-mismatch.
 
