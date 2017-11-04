@@ -121,7 +121,7 @@ DirectX 11.3 is supported on Windows 10.
 * [Direct3D 11.3 Features](https://msdn.microsoft.com/en-us/library/windows/desktop/dn914596.aspx)
 
 # Direct3D 11.4
-_DXUT support for Direct3D 11.4 is optional since it requires the Windows 10 SDK (14393 or later). To enable this support, add a PreprocessorDefine to your VS 2015/VS 2017 project ``USE_DIRECT3D11_4``._
+_DXUT support for Direct3D 11.4 is optional since it requires the Windows 10 SDK (15063 or later). To enable this support, add a PreprocessorDefine to your VS 2017 project ``USE_DIRECT3D11_4``._
 
 If Direct3D 11.4 is supported on the platform at runtime, DXUT will have a Direct3D 11.4 device and immediate device context available for use. If the system only supports DirectX 11.0, 11.1 11.2, or 11.3, these two interface pointers will be null.
 
