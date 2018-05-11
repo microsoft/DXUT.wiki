@@ -14,8 +14,10 @@ See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-
 
 DXUT is being provided as a porting aid for older code that makes use of the legacy DirectX SDK, the deprecated D3DX9/D3DX11 library, and the DXUT11 framework. It is a cleaned up version of the original DXUT11 that will build with the Windows 8.x SDK and does not make use of any legacy DirectX SDK or DirectSetup deployed components.
 
-* The DXUT framework is for use in *Win32 desktop applications*. It not usable for Windows Store apps on Windows 8.x or Windows RT. It does not support Windows phone or Xbox One.
+* The DXUT framework is for use in *Win32 desktop applications*. It not usable for Windows Store apps on Windows 8.x or Windows RT. It does not support Windows phone or Xbox One. It does not support the Universal Windows Platform.
 * This version of DXUT only supports *Direct3D 11*, and therefore is not compatible with Windows XP or early versions of Windows Vista.
+
+For the most part the DXUT device enumeration and windows message handling is overly complex and has a bit too much of the 'everything and the kitchen sink' going on. It includes a lot of stuff for older versions of the OS which are not really relevant, and it has some really strange quirks and buggy behaviors in places as it's been ported multiple times dating back to DirectX 8. New projects should strongly consider avoiding it. For utility support like loading textures, rendering models, etc, consider the [DirectX Tool Kit for DX11](https://blogs.msdn.microsoft.com/chuckw/2012/03/02/directxtk/). For the basic swapchain and render loop, look at the [Direct3D Game VS Template](https://blogs.msdn.microsoft.com/chuckw/2015/01/06/direct3d-win32-game-visual-studio-template/). For modern device enumeration and various swapchain optional features, see [DeviceResources](https://blogs.msdn.microsoft.com/chuckw/2015/12/17/direct3d-game-visual-studio-templates-redux/).
 
 # CodePlex
 DXUT was formerly hosted on [CodePlex](https://dxut.codeplex.com/).
