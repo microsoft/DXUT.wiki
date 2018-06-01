@@ -36,7 +36,7 @@ You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/a
 <table>
  <tr>
   <td>DXUT_2017_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (16299).</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17134).</td>
  </tr>
  <tr>
   <td>DXUT_DirectXTK_2017_Win10</td>
@@ -44,7 +44,7 @@ You can either use the [Add References feature](http://blogs.msdn.com/b/vcblog/a
  </tr>
 </table>
 
-> For VS 2017, use of the [15.4 update](https://blogs.msdn.microsoft.com/chuckw/2017/10/11/windows-10-fall-creators-update-sdk/) or later is recommended.
+> For VS 2017, use of the [15.7 update](https://blogs.msdn.microsoft.com/chuckw/2018/05/07/vs-2017-15-7-update/) or later is recommended.
 
 <table>
  <tr>
