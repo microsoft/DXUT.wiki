@@ -18,10 +18,10 @@
 [Where is the DirectX SDK?](http://blogs.msdn.com/b/chuckw/archive/2012/03/22/where-is-the-directx-sdk.aspx)
 
 # Gamma correct rendering
-[Gamma-correct rendering](http://molecularmusings.wordpress.com/2011/11/21/gamma-correct-rendering/)
-
-[Linear-Space Lighting (i.e. Gamma)](http://filmicgames.com/archives/299)
-
 [Gamma correction](http://en.wikipedia.org/wiki/Gamma_correction)
 
-[GPU Gems 3](http://http.developer.nvidia.com/GPUGems3/gpugems3_ch24.html)
+[Linear-Space Lighting (i.e. Gamma)](http://filmicworlds.com/blog/linear-space-lighting-i-e-gamma/)   
+
+[Chapter 24. The Importance of Being Linear](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch24.html), GPU Gems 3   
+
+[Gamma-correct rendering](https://blog.molecular-matters.com/2011/11/21/gamma-correct-rendering/)   
