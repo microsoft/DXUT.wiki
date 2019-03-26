@@ -2,7 +2,7 @@ http://go.microsoft.com/fwlink/?LinkId=320437
 
 ![DirectX Logo](https://github.com/Microsoft/DXUT/wiki/Dx_logo.GIF) **DXUT for Direct3D 11** is a "GLUT"-like framework for Direct3D 11.x Windows desktop applications; primarily samples, demos, and prototypes.
 
-See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-win32-desktop-update.aspx) for an overview
+See this [blog post](https://walbourn.github.io/dxut-for-win32-desktop-update/) for an overview
 
 [[DXUT]] framework
 
@@ -19,13 +19,13 @@ DXUT is being provided as a porting aid for older code that makes use of the leg
 
 For the most part the DXUT device enumeration and windows message handling is overly complex and has a bit too much of the 'everything and the kitchen sink' going on. It includes a lot of stuff for older versions of the OS which are not really relevant, and it has some really strange quirks and buggy behaviors in places as it's been ported multiple times dating back to DirectX 8. New projects should strongly consider avoiding it.
 
-For utility support like loading textures, rendering models, etc, consider the [DirectX Tool Kit for DX11](https://blogs.msdn.microsoft.com/chuckw/2012/03/02/directxtk/). For the basic swapchain and render loop, look at the [Direct3D Game VS Template](https://blogs.msdn.microsoft.com/chuckw/2015/01/06/direct3d-win32-game-visual-studio-template/). For modern device enumeration and various swapchain optional features, see [DeviceResources](https://blogs.msdn.microsoft.com/chuckw/2015/12/17/direct3d-game-visual-studio-templates-redux/).
+For utility support like loading textures, rendering models, etc, consider the [DirectX Tool Kit for DX11](https://walbourn.github.io/directxtk/). For the basic swapchain and render loop, look at the [Direct3D Game VS Template](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/). For modern device enumeration and various swapchain optional features, see [DeviceResources](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux//).
 
 # CodePlex
 DXUT was formerly hosted on [CodePlex](https://dxut.codeplex.com/).
 
 # Porting from D3DX
-See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
+See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
 
 # Credits
 

@@ -1,21 +1,21 @@
 # Games for Windows and DirectX SDK Blog
-[GitHub](http://blogs.msdn.com/b/chuckw/archive/2015/04/18/github.aspx)
+[GitHub](https://walbourn.github.io/github/)
 
-[CodePlex July 2014 Refresh](http://blogs.msdn.com/b/chuckw/archive/2014/07/31/codeplex-july-2014-refresh.aspx)
+[CodePlex July 2014 Refresh](https://walbourn.github.io/codeplex-july-2014-refresh/)
 
-[CodePlex VS 2013 Refresh](http://blogs.msdn.com/b/chuckw/archive/2013/10/29/codeplex-vs-2013-refresh.aspx)
+[CodePlex VS 2013 Refresh](https://walbourn.github.io/codeplex-vs-2013-refresh/)
 
-[DXUT for Win32 Desktop Update](http://blogs.msdn.com/b/chuckw/archive/2013/09/16/dxut-for-win32-desktop-update.aspx)
+[DXUT for Win32 Desktop Update](https://walbourn.github.io/dxut-for-win32-desktop-update/)
 
-[Effects for Direct3D 11 Update](http://blogs.msdn.com/b/chuckw/archive/2012/10/24/effects-for-direct3d-11-update.aspx)
+[Effects for Direct3D 11 Update](https://walbourn.github.io/effects-for-direct3d-11-update/)
 
-[HLSL, FXC, and D3DCompile](http://blogs.msdn.com/b/chuckw/archive/2012/05/07/hlsl-fxc-and-d3dcompile.aspx)
+[HLSL, FXC, and D3DCompile](https://aka.ms/Tuoxjdx)
 
-[Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx)
+[Where is the DirectX SDK (2013 Edition)?](https://walbourn.github.io/where-is-the-directx-sdk-2013-edition/)
 
-[DirectX SDKs of a certain age](http://blogs.msdn.com/b/chuckw/archive/2012/08/22/directx-sdk-s-of-a-certain-age.aspx)
+[DirectX SDKs of a certain age](https://walbourn.github.io/directx-sdks-of-a-certain-age/)
 
-[Where is the DirectX SDK?](http://blogs.msdn.com/b/chuckw/archive/2012/03/22/where-is-the-directx-sdk.aspx)
+[Where is the DirectX SDK?](https://walbourn.github.io/where-is-the-directx-sdk/)
 
 # Gamma correct rendering
 [Gamma correction](http://en.wikipedia.org/wiki/Gamma_correction)
