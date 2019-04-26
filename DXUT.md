@@ -26,7 +26,7 @@ DXUTIsD3D11Available, DXUTDoesAppSupportD3D11, DXUTIsAppRenderingWithD3D11
 * The `#define DXUT_VERSION` indicates the release version as a decimal number.
 
 # Building
-This code is designed to build with Visual Studio 2015 or later. It requires Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2015 or later includes the Windows 8.1 SDK / Windows 10 SDK.
+This code is designed to build with Visual Studio 2015 or later. It requires Direct3D 11 headers from the Windows 8.x / 10 SDK. Visual Studio 2015 or later includes the Windows 8.1 SDK / Windows 10 SDK.
 
 This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-), [Where is the DirectX SDK (2013 Edition)?](https://walbourn.github.io/where-is-the-directx-sdk-2013-edition/), [Where is the DirectX SDK (2015 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
 
@@ -35,8 +35,19 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
 
 <table>
  <tr>
+  <td>DXUT_2019_Win10</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with the Windows 10 SDK (17763) or later.</td>
+ </tr>
+ <tr>
+  <td>DXUT_DirectXTK_2019_Win10</td>
+  <td>Same as above but without the DDSTextureLoader, ScreenGrab or WICTextureLoader modules as it's assumed you'll be linking with <a href="https://github.com/Microsoft/DirectXTK">DirectXTK</a> which already has them.</td>
+ </tr>
+</table>
+
+<table>
+ <tr>
   <td>DXUT_2017_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17134).</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17763).</td>
  </tr>
  <tr>
   <td>DXUT_DirectXTK_2017_Win10</td>
@@ -44,16 +55,16 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
  </tr>
 </table>
 
-> For VS 2017, use of the [15.7 update](https://walbourn.github.io/vs-2017-15-7-update/) or later is recommended.
+> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) or later is recommended.
 
 <table>
  <tr>
   <td>DXUT_2015<br />DXUT_DirectXTK_2015</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
  </tr>
  <tr>
   <td>DXUT_2015_Win10<br />DXUT_DirectXTK_2015_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with the Windows 10 SDK (14393).</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with the Windows 10 SDK (14393).</td>
  </tr>
 </table>
 
@@ -112,7 +123,7 @@ DirectX 11.3 is supported on Windows 10.
 * [Direct3D 11.3 Features](https://docs.microsoft.com/en-us/windows/desktop/direct3d11/direct3d-11-3-features)
 
 # Direct3D 11.4
-_DXUT support for Direct3D 11.4 is optional since it requires the Windows 10 SDK (15063 or later). To enable this support, add a PreprocessorDefine to your VS 2017 project ``USE_DIRECT3D11_4``._
+_DXUT support for Direct3D 11.4 is optional since it requires the Windows 10 SDK (15063 or later). To enable this support, add a PreprocessorDefine to your VS 2017/2019 project ``USE_DIRECT3D11_4``._
 
 If Direct3D 11.4 is supported on the platform at runtime, DXUT will have a Direct3D 11.4 device and immediate device context available for use. If the system only supports DirectX 11.0, 11.1 11.2, or 11.3, these two interface pointers will be null.
 
