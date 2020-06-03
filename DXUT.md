@@ -57,19 +57,6 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
 
 > For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) or later is recommended.
 
-<table>
- <tr>
-  <td>DXUT_2015<br />DXUT_DirectXTK_2015</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
- </tr>
- <tr>
-  <td>DXUT_2015_Win10<br />DXUT_DirectXTK_2015_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with the Windows 10 SDK (14393).</td>
- </tr>
-</table>
-
-> For VS 2015, use of the [Update 3](https://walbourn.github.io/visual-studio-2015-update-3/) is recommended.
-
 In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
 
 # Direct3D 11.1
