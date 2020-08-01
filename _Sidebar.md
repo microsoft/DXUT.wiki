@@ -16,6 +16,10 @@
 
 [DirectXTex](https://github.com/Microsoft/DirectXTex)
 
+[DXCapsViewer](https://github.com/microsoft/DxCapsViewer)
+
+[UVAtlas](https://github.com/microsoft/UVAtlas)
+
 [Effects 11](https://github.com/Microsoft/FX11)
 
 [DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
