@@ -26,11 +26,13 @@ DXUTIsD3D11Available, DXUTDoesAppSupportD3D11, DXUTIsAppRenderingWithD3D11
 * The `#define DXUT_VERSION` indicates the release version as a decimal number.
 
 # Building
-This code is designed to build with Visual Studio 2015 or later. It requires Direct3D 11 headers from the Windows 8.x / 10 SDK. Visual Studio 2015 or later includes the Windows 8.1 SDK / Windows 10 SDK.
+This code is designed to build with Visual Studio 20176 or later. It requires Direct3D 11 headers from the Windows 10 SDK which is included with Visual Studio.
 
-This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-), [Where is the DirectX SDK (2013 Edition)?](https://walbourn.github.io/where-is-the-directx-sdk-2013-edition/), [Where is the DirectX SDK (2015 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
+This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-), [Where is the DirectX SDK (2021 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
 
 # Adding to a VS solution
+
+## Using project-to-project references
 You can either use the [Add References feature](https://devblogs.microsoft.com/cppblog/flexible-project-to-project-references/) to reference the DXUT ``vcxproj`` files in your solution, or more commonly you just add the various DXUT files directly to your project. By convention, they are put into a "DXUT" filter and this includes both Core and Optional content--only Core is 'required'.
 
 <table>
@@ -57,7 +59,20 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
 
 > For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) or later is recommended.
 
-In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Plaforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
+In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
+
+## Using the vcpkg C++ library manager
+The _DXUT_ is also available through the [vcpkg](https://github.com/microsoft/vcpkg) C++ Library Manager.
+
+```
+vcpkg install dxut
+```
+
+For the 64-bit version of the library, use:
+
+```
+vcpkg install dxut:x64-windows
+```
 
 # Direct3D 11.1
 If Direct3D 11.1 is supported on the platform at runtime, DXUT will have a Direct3D 11.1 device and immediate device context available for use. If the system only supports DirectX 11.0, these two interface pointers will be null.
