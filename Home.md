@@ -2,7 +2,7 @@ http://go.microsoft.com/fwlink/?LinkId=320437
 
 [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DXUT?style=for-the-badge)](https://github.com/microsoft/DXUT/releases/latest)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DXUT?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DXUT?style=for-the-badge) ![Azure DevOps build](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1643?style=for-the-badge)
 
 ![DirectX Logo](https://github.com/Microsoft/DXUT/wiki/Dx_logo.GIF) **DXUT for Direct3D 11** is a "GLUT"-like framework for Direct3D 11.x Windows desktop applications; primarily samples, demos, and prototypes.
 
