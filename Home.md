@@ -17,6 +17,8 @@ See this [blog post](https://walbourn.github.io/dxut-for-win32-desktop-update/) 
 
 [[Resources]]
 
+*This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
+
 # Disclaimer
 
 DXUT is being provided as a porting aid for older code that makes use of the legacy DirectX SDK, the deprecated D3DX9/D3DX11 library, and the DXUT11 framework. It is a cleaned up version of the original DXUT11 that will build with the Windows 8.x SDK and does not make use of any legacy DirectX SDK or DirectSetup deployed components.
@@ -28,8 +30,24 @@ For the most part the DXUT device enumeration and windows message handling is ov
 
 For utility support like loading textures, rendering models, etc, consider the [DirectX Tool Kit for DX11](https://walbourn.github.io/directxtk/). For the basic swapchain and render loop, look at the [Direct3D Game VS Template](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/). For modern device enumeration and various swapchain optional features, see [DeviceResources](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux//).
 
+# vcpkg C++ Package Manager
+
+DXUT has a vcpkg installation [port](https://github.com/microsoft/vcpkg/tree/master/ports/dxut) as well.
+
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
+
+# Support
+
+For questions, consider using [Stack Overflow](https://stackoverflow.com/questions/tagged/directxtk) with the *dxut* tag.
+
+# Contributing
+
+This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
+
+# Trademarks
+
+This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party's policies.
 
 # Credits
 
