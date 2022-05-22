@@ -24,3 +24,5 @@
 [Effects 11](https://github.com/Microsoft/FX11)
 
 [DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
+
+[DirectX SDK Legacy Samples](https://github.com/walbourn/directx-sdk-legacy-samples)
