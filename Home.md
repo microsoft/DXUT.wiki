@@ -28,9 +28,6 @@ For the most part the DXUT device enumeration and windows message handling is ov
 
 For utility support like loading textures, rendering models, etc, consider the [DirectX Tool Kit for DX11](https://walbourn.github.io/directxtk/). For the basic swapchain and render loop, look at the [Direct3D Game VS Template](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/). For modern device enumeration and various swapchain optional features, see [DeviceResources](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux//).
 
-# CodePlex
-DXUT was formerly hosted on [CodePlex](https://dxut.codeplex.com/).
-
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
 
