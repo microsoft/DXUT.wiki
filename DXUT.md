@@ -26,7 +26,7 @@ DXUTIsD3D11Available, DXUTDoesAppSupportD3D11, DXUTIsAppRenderingWithD3D11
 * The `#define DXUT_VERSION` indicates the release version as a decimal number.
 
 # Building
-This code is designed to build with Visual Studio 20176 or later. It requires Direct3D 11 headers from the Windows 10 SDK which is included with Visual Studio.
+This code is designed to build with Visual Studio 2019 or later. It requires Direct3D 11 headers from the Windows 10 SDK which is included with Visual Studio.
 
 This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-), [Where is the DirectX SDK (2021 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
 
@@ -37,8 +37,19 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
 
 <table>
  <tr>
+  <td>DXUT_2022_Win10</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2022 Community, Professional or higher with the latest Windows SDK.</td>
+ </tr>
+ <tr>
+  <td>DXUT_DirectXTK_2022_Win10</td>
+  <td>Same as above but without the DDSTextureLoader, ScreenGrab or WICTextureLoader modules as it's assumed you'll be linking with <a href="https://github.com/Microsoft/DirectXTK">DirectXTK</a> which already has them.</td>
+ </tr>
+</table>
+
+<table>
+ <tr>
   <td>DXUT_2019_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with the latest Windows SDK .</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with the latest Windows SDK.</td>
  </tr>
  <tr>
   <td>DXUT_DirectXTK_2019_Win10</td>
@@ -46,18 +57,7 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
  </tr>
 </table>
 
-<table>
- <tr>
-  <td>DXUT_2017_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (19041).</td>
- </tr>
- <tr>
-  <td>DXUT_DirectXTK_2017_Win10</td>
-  <td>Same as above but without the DDSTextureLoader, ScreenGrab or WICTextureLoader modules as it's assumed you'll be linking with <a href="https://github.com/Microsoft/DirectXTK">DirectXTK</a> which already has them.</td>
- </tr>
-</table>
-
-> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) or later is recommended.
+> For VS 2019, use of the 16.9 update or later is required.
 
 In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
 
