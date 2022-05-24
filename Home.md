@@ -38,7 +38,7 @@ See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalent
 
 # Support
 
-For questions, consider using [Stack Overflow](https://stackoverflow.com/questions/tagged/directxtk) with the *dxut* tag.
+For questions, consider using [Stack Overflow](https://stackoverflow.com/questions/tagged/dxut) with the *dxut* tag.
 
 # Contributing
 
