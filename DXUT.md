@@ -74,6 +74,13 @@ For the 64-bit version of the library, use:
 vcpkg install dxut:x64-windows
 ```
 
+If you are using the **dxut** port in the same project as **directxtk*, then specify the ``[dxtk]`` feature to remove code duplication which can result in link failures.
+
+```
+vcpkg install dxut[dxtk]
+vcpkg install directxtk
+```
+
 # Direct3D 11.1
 If Direct3D 11.1 is supported on the platform at runtime, DXUT will have a Direct3D 11.1 device and immediate device context available for use. If the system only supports DirectX 11.0, these two interface pointers will be null.
 
