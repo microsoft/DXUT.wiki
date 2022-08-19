@@ -74,7 +74,7 @@ For the 64-bit version of the library, use:
 vcpkg install dxut:x64-windows
 ```
 
-If you are using the **dxut** port in the same project as **directxtk*, then specify the ``[dxtk]`` feature to remove code duplication which can result in link failures.
+If you are using the **dxut** port in the same project as **directxtk**, then specify the ``[dxtk]`` feature to remove code duplication which can result in link failures.
 
 ```
 vcpkg install dxut[dxtk]
