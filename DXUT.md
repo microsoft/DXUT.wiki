@@ -57,7 +57,7 @@ You can either use the [Add References feature](https://devblogs.microsoft.com/c
  </tr>
 </table>
 
-> For VS 2019, use of the 16.9 update or later is required.
+> For VS 2019, use of the [16.11](https://walbourn.github.io/vs-2019-update-11/) is required as all previous versions are no longer supported.
 
 In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the path `$(SolutionDir)\DXUT\Core;$(SolutionDir)\DXUT\Optional;` to the _Additional Include Directories_ properties. Click Apply.
 
