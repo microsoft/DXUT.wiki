@@ -1,6 +1,7 @@
 See [DXUT for Win32 Desktop Update](https://walbourn.github.io/dxut-for-win32-desktop-update/)
 
 # Differences from the original DXUT11
+
 * DXUT11 now makes use of the Standard C++ Library; no longer includes CGrowableArray or CDXUTStack
 
 * All math functionality uses [DirectXMath](https://walbourn.github.io/introducing-directxmath/) instead of legacy D3DXMath 
@@ -8,16 +9,16 @@ See [DXUT for Win32 Desktop Update](https://walbourn.github.io/dxut-for-win32-de
 * Includes new helpers to replace common deprecated D3DX usage: DXUTCompileFromFile, DXUTCreateShaderResourceViewFromFile, DXUTCreateTextureFromFile, DXUTSaveTextureToFile
 
 * This version only supports Direct3D 11. It has no support for Direct3D 9 or Windows XP. The following API elements are therefore no longer in DXUT11: 
- * DXUTDevice9.h/.cpp 
- * struct DXUTD3D9DeviceSettings 
- * enum DXUTDeviceVersion 
- * callbacks LPDXUTCALLBACKISD3D9DEVICEACCEPTABLE, LPDXUTCALLBACKD3D9DEVICECREATED, LPDXUTCALLBACKD3D9DEVICERESET, LPDXUTCALLBACKD3D9FRAMERENDER, LPDXUTCALLBACKD3D9DEVICELOST, LPDXUTCALLBACKD3D9DEVICEDESTROYED 
- * DXUTSetCallbackD3D9DeviceAcceptable, DXUTSetCallbackD3D9DeviceCreated, DXUTSetCallbackD3D9DeviceReset, DXUTSetCallbackD3D9FrameRender, DXUTSetCallbackD3D9DeviceLost, DXUTSetCallbackD3D9DeviceDestroyed 
- * DXUTSetD3DVersionSupport. DXUTGetD3D9Object, DXUTGetD3D9Device, DXUTGetD3D9PresentParameters, DXUTGetD3D9BackBufferSurfaceDesc, DXUTGetD3D9DeviceCaps, DXUTGetD3D9DeviceCaps, DXUTDoesAppSupportD3D9, DXUTIsAppRenderingWithD3D9 
+  * DXUTDevice9.h/.cpp 
+  * struct DXUTD3D9DeviceSettings 
+  * enum DXUTDeviceVersion 
+  * callbacks LPDXUTCALLBACKISD3D9DEVICEACCEPTABLE, LPDXUTCALLBACKD3D9DEVICECREATED, LPDXUTCALLBACKD3D9DEVICERESET, LPDXUTCALLBACKD3D9FRAMERENDER, LPDXUTCALLBACKD3D9DEVICELOST, LPDXUTCALLBACKD3D9DEVICEDESTROYED 
+  * DXUTSetCallbackD3D9DeviceAcceptable, DXUTSetCallbackD3D9DeviceCreated, DXUTSetCallbackD3D9DeviceReset, DXUTSetCallbackD3D9FrameRender, DXUTSetCallbackD3D9DeviceLost, DXUTSetCallbackD3D9DeviceDestroyed 
+  * DXUTSetD3DVersionSupport. DXUTGetD3D9Object, DXUTGetD3D9Device, DXUTGetD3D9PresentParameters, DXUTGetD3D9BackBufferSurfaceDesc, DXUTGetD3D9DeviceCaps, DXUTGetD3D9DeviceCaps, DXUTDoesAppSupportD3D9, DXUTIsAppRenderingWithD3D9 
 DXUTIsD3D11Available, DXUTDoesAppSupportD3D11, DXUTIsAppRenderingWithD3D11 
- * DXUTSnapD3D9Screenshot, DXUTD3DFormatToString, DXUTConvertDeviceSettings11to9, DXUTConvertDeviceSettings9to11, ConvertFormatD3D9ToDXGI, ConvertFormatDXGIToD3D9, DXUTTraceDecl, DXUTTraceD3DDECLUSAGEtoString, DXUTTraceD3DDECLMETHODtoString, DXUTTraceD3DDECLTYPEtoString 
- * DXUTCreateRefDevice9 
- * CDXUTXFileMesh
+  * DXUTSnapD3D9Screenshot, DXUTD3DFormatToString, DXUTConvertDeviceSettings11to9, DXUTConvertDeviceSettings9to11, ConvertFormatD3D9ToDXGI, ConvertFormatDXGIToD3D9, DXUTTraceDecl, DXUTTraceD3DDECLUSAGEtoString, DXUTTraceD3DDECLMETHODtoString, DXUTTraceD3DDECLTYPEtoString 
+  * DXUTCreateRefDevice9 
+  * CDXUTXFileMesh
 
 * DXUT11 no longer uses the legacy DXERR.LIB or DXERR9.LIB. It includes a copy of the [standalone DxErr](https://walbourn.github.io/wheres-dxerr-lib).
 
@@ -80,6 +81,19 @@ If you are using the **dxut** port in the same project as **directxtk**, then sp
 vcpkg install dxut[dxtk]
 vcpkg install directxtk
 ```
+## CMake
+
+You can reference the *DXUT* CMake package using:
+
+```
+find_package(dxut CONFIG REQUIRED)
+
+target_link_libraries(foo Microsoft::DXUT Microsoft::DXUTOpt)
+```
+
+If using *vcpkg C++ Package Manager*, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg\scripts\buildsystems\vcpkg.cmake``. If not using *vcpkg*, you need to provide a per-configuration path to the installed location in the ``directxtk12_DIR`` variable. Otherwise the ``find_package`` will fail.
+
+> The MinGW linker is very sensitive to link library order. If you get unresolved symbols in the DXUT library using this toolset, then try changing the link order (first DXUTOpt, then DXUT, and then Windows system libraries). For examples of this, see [directx-sdk-samples](https://github.com/walbourn/directx-sdk-samples/blob/main/BasicHLSL11/CMakeLists.txt).
 
 # Direct3D 11.1
 If Direct3D 11.1 is supported on the platform at runtime, DXUT will have a Direct3D 11.1 device and immediate device context available for use. If the system only supports DirectX 11.0, these two interface pointers will be null.
@@ -178,6 +192,13 @@ DXUT makes use of `LOAD_LIBRARY_SEARCH_SYSTEM32` which requires [KB 2533623](htt
  
 When creating a device with the `D3D11_CREATE_DEVICE_DEBUG` flag, you must have the [correct version](https://walbourn.github.io/direct3d-sdk-debug-layer-tricks/) of the SDKDebugLayer installed on your system for your OS.
 
+* ``dxgi.lib``: Provides the DXGI factory creation function ``CreateDXGIFactory1`` / ``CreateDXGIFactory2``
+* ``dxguid.lib``: Provides COM GUID values for ``IID_ID3D11Device``, ``WKPDID_D3DDebugObjectName``, etc.
+
+* ``comctl32.lib``, ``usp10.lib``: These are required for the DXUT GUI library.
+
+* ``windowscodecs.lib`` or ``uuid.lib``: Provides COM GUID values for WIC usage such as ``CLSID_WICImagingFactory``, ``CLSID_WICImagingFactory1``, ``CLSID_WICImagingFactory2``, etc.
+* For Win32 desktop applications, ``ole32.lib``: Provides ``CoCreateInstance`` needed for WIC.
+
 # Release Notes
 DXUT currently requires that ``Font.DDS`` be available in the ``Media\UI`` folder. ``DXUTControls.DDS`` is not actually read at runtime, but is included for completeness.
-
