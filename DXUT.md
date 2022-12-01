@@ -195,7 +195,7 @@ When creating a device with the `D3D11_CREATE_DEVICE_DEBUG` flag, you must have 
 * ``dxgi.lib``: Provides the DXGI factory creation function ``CreateDXGIFactory1`` / ``CreateDXGIFactory2``
 * ``dxguid.lib``: Provides COM GUID values for ``IID_ID3D11Device``, ``WKPDID_D3DDebugObjectName``, etc.
 
-* ``comctl32.lib``, ``usp10.lib``: These are required for the DXUT GUI library.
+* ``comctl32.lib``, ``imm32.lib``, ``usp10.lib``: These are required for the DXUT GUI library.
 
 * ``windowscodecs.lib`` or ``uuid.lib``: Provides COM GUID values for WIC usage such as ``CLSID_WICImagingFactory``, ``CLSID_WICImagingFactory1``, ``CLSID_WICImagingFactory2``, etc.
 * For Win32 desktop applications, ``ole32.lib``: Provides ``CoCreateInstance`` needed for WIC.
