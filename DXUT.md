@@ -176,7 +176,7 @@ See [this sample](http://code.msdn.microsoft.com/DXUTDirectXTK-Simple-Win32-9cf7
 Note that DXUT uses left-handed view coordinates. Many aspects of DirectXTK default to right-handed view coordinates, but can be made to work with left-handed as well.
 
 # Dependencies 
-The DXUT library requires the [D3DCompile DLL](https://aka.ms/Tuoxjdx) to be present at runtime.
+The DXUT library requires the [D3DCompile DLL](https://walbourn.github.io/hlsl-fxc-and-d3dcompile/) to be present at runtime.
 
 * When using the Windows 8.1 SDK . Windows 10 SDK and targeting only Windows 8.1 or Windows 10, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image.
 
