@@ -91,7 +91,7 @@ find_package(dxut CONFIG REQUIRED)
 target_link_libraries(foo Microsoft::DXUT Microsoft::DXUTOpt)
 ```
 
-If using *vcpkg C++ Package Manager*, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg\scripts\buildsystems\vcpkg.cmake``. If not using *vcpkg*, you need to provide a per-configuration path to the installed location in the ``directxtk12_DIR`` variable. Otherwise the ``find_package`` will fail.
+If using *vcpkg C++ Package Manager*, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg\scripts\buildsystems\vcpkg.cmake``. If not using *vcpkg*, you need to provide a per-configuration path to the installed location in the ``dxut_DIR`` variable. Otherwise the ``find_package`` will fail.
 
 > The MinGW linker is very sensitive to link library order. If you get unresolved symbols in the DXUT library using this toolset, then try changing the link order (first DXUTOpt, then DXUT, and then Windows system libraries). For examples of this, see [directx-sdk-samples](https://github.com/walbourn/directx-sdk-samples/blob/main/BasicHLSL11/CMakeLists.txt).
 
