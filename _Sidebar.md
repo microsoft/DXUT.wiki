@@ -14,6 +14,8 @@
 
 # Related Projects
 
+[DirectXMath](https://github.com/Microsoft/DirectXMath)
+
 [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
 
 [DirectXMesh](https://github.com/Microsoft/DirectXMesh)
