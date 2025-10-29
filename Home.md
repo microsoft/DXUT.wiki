@@ -1,5 +1,7 @@
 http://go.microsoft.com/fwlink/?LinkId=320437
 
+:warning: *This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
+
 [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DXUT?style=for-the-badge)](https://github.com/microsoft/DXUT/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DXUT?style=for-the-badge)
 
 ![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2209?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2210?label=BUILD%20%28VS%202022%29&style=for-the-badge)
@@ -15,8 +17,6 @@ See this [blog post](https://walbourn.github.io/dxut-for-win32-desktop-update/) 
 [[Samples]]
 
 [[Resources]]
-
-*This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
 
 # Disclaimer
 
